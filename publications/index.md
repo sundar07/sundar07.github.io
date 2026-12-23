@@ -6,7 +6,7 @@ title: Publications
 \* Equal contribution \
 &#8224; Joint corresponding author
 
-- <a href="https://doi.org/10.64898/2026.12.15.773812" target="_blank">An adhesion-dependent process terminates convergence flows in zebrafish embryosg</a><br />
+- <a href="https://doi.org/10.64898/2026.12.15.773812" target="_blank">An adhesion-dependent process terminates convergence flows in zebrafish embryos</a><br />
 Nagarajan S., Popovic M., **Naganathan S.R.** <br>
 bioRxiv (2026) <br> <br>
 
