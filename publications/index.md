@@ -6,6 +6,10 @@ title: Publications
 \* Equal contribution \
 &#8224; Joint corresponding author
 
+- <a href="https://doi.org/10.64898/2026.12.15.773812" target="_blank">An adhesion-dependent process terminates convergence flows in zebrafish embryosg</a><br />
+Nagarajan S., Popovic M., **Naganathan S.R.** <br>
+bioRxiv (2026) <br> <br>
+
 - <a href="https://www.nature.com/articles/s41592-025-02761-9" target="_blank">Pushing the limits of automated cell tracking</a><br />
 Nagarajan S., **Naganathan S.R.** <br>
 Nature Methods (2025) <br> <br>
