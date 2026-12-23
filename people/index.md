@@ -10,19 +10,7 @@ layout: page
         
 <br/>
 
-<img src="{{ "/Images/Shweta.jpg" | prepend: site.baseurl }}" width="200" height="250" alt="UM" style="float:right;margin-left: 15px; margin-right: 15px;margin-top: 10px">
-<font color="#fc0">
-        <b>Shweta Verma</b> (Postdoctoral fellow)
-</font>
-<p align="justify">
-Shweta did her under graduation in Microbiology and pursued her graduation in Biochemistry from Delhi University. She did her Ph.D under Dr. Chetana
-Sachidanandan in IGIB, Delhi, where she explored the role of lysine acetyltransferases in neural crest development. Currently, her research focuses on understanding cleft palate
-morphogenesis using zebrafish as a model. Beyond her scientific work, Shweta enjoys reading, stargazing, and trekking. When she's not in the lab, you'll likely
-find her spending time with dogs!</p>
-
-<br/>
-
-<img src="{{ "/Images/Swetha.jpg" | prepend: site.baseurl }}" width="200" height="250" alt="UM" style="float:left; margin-right: 15px;margin-top: 10px">
+<img src="{{ "/Images/Swetha.jpg" | prepend: site.baseurl }}" width="200" height="250" alt="UM" style="float:right; margin-left: 15px;margin-right: 15px;margin-top: 10px">
 <font color="#fc0">
         <b>Swetha Nagarajan</b> (PhD student)
 </font>
@@ -30,7 +18,7 @@ find her spending time with dogs!</p>
 
 <br/>
 
-<img src="{{ "/Images/Siddhartha.jpg" | prepend: site.baseurl }}" width="200" height="250" alt="UM" style="float:right;margin-left: 15px; margin-right: 15px;margin-top: 10px">
+<img src="{{ "/Images/Siddhartha.jpg" | prepend: site.baseurl }}" width="200" height="250" alt="UM" style="float:left;margin-right: 15px;margin-top: 10px">
 <font color="#fc0">
         <b>Siddhartha Bardhan</b> (PhD student)
 </font>
@@ -38,9 +26,9 @@ find her spending time with dogs!</p>
 
 <br/>
 <br/>
-<br/>
+<br/> 
 
-<img src="{{ "/Images/Neha.jpg" | prepend: site.baseurl }}" width="200" height="250" alt="UM" style="float:left;margin-right: 15px;margin-top: 10px">
+<img src="{{ "/Images/Neha.jpg" | prepend: site.baseurl }}" width="200" height="250" alt="UM" style="float:right;margin-left: 15px; margin-right: 15px;margin-top: 10px">
 <font color="#fc0">
         <b>Neha Vats</b> (PhD student)
 </font>
@@ -48,7 +36,7 @@ find her spending time with dogs!</p>
 
 <br/>
 
-<img src="{{ "/Images/Nandini.jpg" | prepend: site.baseurl }}" width="200" height="250" alt="UM" style="float:right;margin-left: 15px;margin-right: 15px;margin-top: 10px">
+<img src="{{ "/Images/Nandini.jpg" | prepend: site.baseurl }}" width="200" height="250" alt="UM" style="float:left;margin-right: 15px;margin-top: 10px">
 <font color="#fc0">
         <b>Nandini Bhargava</b> (I-PhD student)
 </font>
@@ -60,7 +48,7 @@ find her spending time with dogs!</p>
 <br/>
 <br/>
 
-<img src="{{ "/Images/SUV.jpg" | prepend: site.baseurl }}" width="200" height="250" alt="UM" style="float:left; margin-right: 15px;margin-top: 10px">
+<img src="{{ "/Images/SUV.jpg" | prepend: site.baseurl }}" width="200" height="250" alt="UM" style="float:right;margin-left: 15px; margin-right: 15px;margin-top: 10px">
 <font color="#fc0">
         <b>Subhanjan Venugopal</b> (I-PhD student)
 </font>
@@ -83,9 +71,11 @@ Arkajyoti completed his B.Sc. (hons) in microbiology from St. Xavier's College, 
 
 ### [Alumni from lab](#Old-people) <br/>
 
+- Shweta Verma (Postdoc, Sep 2024 - Nov 2026) - Moved to the lab of Yang Chai, University of Southern California, as a postdoctoral fellow 
+
 - Swarali Dighe (Masters by Research, Aug 2022 - July 2025)
 
-- Ankitkumar Vishwakarma (Junior Research Fellow, Aug 2024 - April 2025) - Became a senior research associate and image analyst at Biocon Bristol Myers Squibb Research and Development Center, Bengaluru
+- Ankitkumar Vishwakarma (Junior Research Fellow, Aug 2024 - April 2025) - Moved to Biocon Bristol Myers Squibb Research and Development Center, Bengaluru as a senior image analysis professional
 
 - Jeetnet Baar (Junior Research Fellow, July 2023 - Feb 2024) - Moved on to do a PhD under Dr. Qiang Liu at the University of Saskatchewan, Canada
 
